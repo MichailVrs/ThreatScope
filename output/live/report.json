@@ -1,0 +1,50 @@
+{
+  "source": "eve_public.json",
+  "virustotal_mode": "api",
+  "risk_thresholds": {
+    "medium": 25,
+    "high": 50,
+    "critical": 75
+  },
+  "totals": {
+    "events_read": 1,
+    "unique_ips": 1,
+    "dns_requests": 1,
+    "alerts": 0,
+    "assessments": 1,
+    "incomplete": 0
+  },
+  "top_ips": {
+    "1.1.1.1": 1
+  },
+  "risk_distribution": {
+    "Низкий": 1,
+    "Средний": 0,
+    "Высокий": 0,
+    "Критический": 0
+  },
+  "results": [
+    {
+      "minute": "2026-12-11T10:00:00+00:00",
+      "src_ip": "1.1.1.1",
+      "dns_requests": 1,
+      "alerts": 0,
+      "severity": null,
+      "reason": "",
+      "malicious": 0,
+      "suspicious": 0,
+      "vt_points": 0,
+      "alert_points": 0,
+      "dns_points": 2,
+      "risk_score": 2,
+      "risk_upper": 2,
+      "risk_level": "Низкий",
+      "risk_complete": true,
+      "action": "log"
+    }
+  ],
+  "suricata_thresholds": {
+    "dns_requests_per_minute": 10,
+    "max_alert_severity": 2
+  }
+}

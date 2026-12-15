@@ -1,0 +1,53 @@
+{
+    "description": "Синтетические ответы для учебного журнала. Все числа вымышлены.",
+    "reports": [
+        {
+            "data": {
+                "type": "ip_address",
+                "id": "192.0.2.10",
+                "attributes": {
+                    "last_analysis_stats": {
+                        "malicious": 0, "suspicious": 0, "harmless": 60,
+                        "undetected": 10, "timeout": 0
+                    }
+                }
+            }
+        },
+        {
+            "data": {
+                "type": "ip_address",
+                "id": "192.0.2.20",
+                "attributes": {
+                    "last_analysis_stats": {
+                        "malicious": 2, "suspicious": 1, "harmless": 55,
+                        "undetected": 12, "timeout": 0
+                    }
+                }
+            }
+        },
+        {
+            "data": {
+                "type": "ip_address",
+                "id": "192.0.2.30",
+                "attributes": {
+                    "last_analysis_stats": {
+                        "malicious": 5, "suspicious": 2, "harmless": 50,
+                        "undetected": 13, "timeout": 0
+                    }
+                }
+            }
+        },
+        {
+            "data": {
+                "type": "ip_address",
+                "id": "192.0.2.40",
+                "attributes": {
+                    "last_analysis_stats": {
+                        "malicious": 12, "suspicious": 3, "harmless": 40,
+                        "undetected": 14, "timeout": 1
+                    }
+                }
+            }
+        }
+    ]
+}

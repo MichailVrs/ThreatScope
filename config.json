@@ -1,0 +1,14 @@
+{
+    "suricata_log": "data/eve.json",
+    "output_dir": "output",
+    "virustotal_sample": "data/virustotal_sample.json",
+    "virustotal_max_requests": 4,
+    "virustotal_timeout_seconds": 10,
+    "dns_requests_per_minute": 10,
+    "max_alert_severity": 2,
+    "risk_thresholds": {
+        "medium": 25,
+        "high": 50,
+        "critical": 75
+    }
+}

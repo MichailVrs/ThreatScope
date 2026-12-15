@@ -1,0 +1,17 @@
+# Локальное окружение и настройки
+.venv/
+.env
+.env.*
+!.env.example
+
+# Временные файлы Python и редакторов
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+
+# Журнал работы. Отчёты и графики из output/ оставляем в Git.
+logs/*
+!logs/.gitkeep
+output/ci/
