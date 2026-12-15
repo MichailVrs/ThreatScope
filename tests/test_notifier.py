@@ -38,7 +38,10 @@ class NotifierTests(unittest.TestCase):
             "SMTP_HOST=smtp.example.test\nSMTP_USER=sender@example.test\n"
             "SMTP_PASSWORD=test-only\nEMAIL_TO=reader@example.test\n", encoding="utf-8"
         )
-        self.enterContext(patch.dict(os.environ, {}, clear=True))
+        mail_vars = ("SMTP_HOST", "SMTP_PORT", "SMTP_USER", "SMTP_PASSWORD", "EMAIL_TO")
+        self.enterContext(patch.dict(os.environ, dict.fromkeys(mail_vars, "")))
+        # Почтовые тесты не должны зависеть от системного хранилища сертификатов.
+        self.create_context = self.enterContext(patch("src.notifier.ssl.create_default_context"))
         self.tls = self.enterContext(patch("src.notifier.smtplib.SMTP_SSL"))
         self.smtp = self.enterContext(patch("src.notifier.smtplib.SMTP"))
         self.console = self.enterContext(redirect_stdout(StringIO()))
@@ -64,6 +67,9 @@ class NotifierTests(unittest.TestCase):
     def test_one_digest_for_two_actions(self):
         self.report["virustotal_mode"] = "api"
         self.assertTrue(notify(self.report, self.env, preview=False))
+        self.create_context.assert_called_once_with()
+        self.tls.assert_called_once_with("smtp.example.test", 465, timeout=10,
+                                         context=self.create_context.return_value)
         server = self.tls.return_value.__enter__.return_value
         server.login.assert_called_once_with("sender@example.test", "test-only")
         server.send_message.assert_called_once()
@@ -78,6 +84,8 @@ class NotifierTests(unittest.TestCase):
         with patch.dict(os.environ, {"SMTP_PORT": "587"}):
             self.assertTrue(notify(self.report, self.env, preview=False))
         server = self.smtp.return_value.__enter__.return_value
+        self.create_context.assert_called_once_with()
+        server.starttls.assert_called_once_with(context=self.create_context.return_value)
         self.assertEqual([call[0] for call in server.method_calls],
                          ["starttls", "login", "send_message"])
 
@@ -86,6 +94,7 @@ class NotifierTests(unittest.TestCase):
         server.starttls.side_effect = smtplib.SMTPNotSupportedError("no TLS")
         with patch.dict(os.environ, {"SMTP_PORT": "587"}), self.assertLogs(level="ERROR"):
             self.assertFalse(notify(self.report, self.env, preview=False))
+        server.starttls.assert_called_once_with(context=self.create_context.return_value)
         server.login.assert_not_called()
         server.send_message.assert_not_called()
 
@@ -107,5 +116,6 @@ class NotifierTests(unittest.TestCase):
         server.login.side_effect = smtplib.SMTPAuthenticationError(535, b"test-only")
         with self.assertLogs(level="ERROR") as messages:
             self.assertFalse(notify(self.report, self.env, preview=False))
+        server.login.assert_called_once_with("sender@example.test", "test-only")
         self.assertNotIn("test-only", str(messages.output))
         server.send_message.assert_not_called()
