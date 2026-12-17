@@ -1,0 +1,293 @@
+{
+  "description": "Учебные ответы VirusTotal. Все вердикты вымышлены.",
+  "reports": [
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.7",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.13",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 1
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.18",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.26",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 2,
+            "suspicious": 1
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.34",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.41",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 1,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.52",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.56",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 4,
+            "suspicious": 2
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.68",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.72",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.83",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 6,
+            "suspicious": 2
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.91",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 2
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.104",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 3,
+            "suspicious": 1
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.119",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 2,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.124",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.133",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 1,
+            "suspicious": 1
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.147",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 1
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.158",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 3,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.169",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.182",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 2,
+            "suspicious": 1
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.196",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.207",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 1,
+            "suspicious": 2
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.215",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 8,
+            "suspicious": 3
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "ip_address",
+        "id": "192.0.2.231",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    }
+  ]
+}
