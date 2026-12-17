@@ -39,9 +39,13 @@ def plot_top_ips(report: dict, path: Path) -> None:
     if top:
         wide_labels = max(map(len, top)) > 16
         left = 0.45 if wide_labels else 0.23
-        ax = figure.add_axes([left, 0.19, 0.93 - left, 0.48])
+        ax = figure.add_axes([left, 0.23, 0.93 - left, 0.44])
+        ax.set_xlabel("Количество DNS-запросов", labelpad=8, fontsize=11, color=INK)
+        ax.set_ylabel("IP-адрес отправителя", labelpad=12, fontsize=11, color=INK)
         values = list(top.values())
         bars = ax.barh(list(top), values, height=0.56, color=TEAL)
+        if len(top) == 1:
+            ax.set_ylim(-1.5, 1.5)  # Оставить отступы вокруг единственного столбца.
         ax.invert_yaxis()
         ax.set_xlim(0, max(values) * 1.14)
         ax.xaxis.set_major_locator(MaxNLocator(nbins=6, integer=True))
